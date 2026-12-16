@@ -1,0 +1,32 @@
+---
+---
+{% include base_path %}
+<!doctype html>
+<html lang="{{ site.locale | slice: 0, 2 }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="{{ site.name | escape }}">
+  <meta name="description" content="{{ page.excerpt | escape }}">
+  {% include seo.html %}
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title | escape }} Feed" href="{{ '/feed.xml' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/images/favicon-32x32.png' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="16x16" href="{{ '/images/favicon-16x16.png' | relative_url }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/images/apple-touch-icon-180x180.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/folio.css' | relative_url }}">
+</head>
+<body id="top">
+  {{ content }}
+  <script>
+    const button = document.querySelector('.theme');
+    function setTheme(dark) {
+      document.documentElement.classList.toggle('dark', dark);
+      button.setAttribute('aria-pressed', String(dark));
+    }
+    setTheme(matchMedia('(prefers-color-scheme: dark)').matches);
+    button.addEventListener('click', () => setTheme(!document.documentElement.classList.contains('dark')));
+    button.hidden = false;
+  </script>
+  {% include analytics.html %}
+</body>
+</html>

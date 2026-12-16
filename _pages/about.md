@@ -1,112 +1,141 @@
 ---
 permalink: /
+layout: folio
 title: ""
-excerpt: "Yang Wang is a software engineer at Microsoft Azure HPC building high-performance, resilient networking and infrastructure for large-scale AI and HPC systems."
-author_profile: true
-redirect_from: 
+excerpt: "Yang Wang, Microsoft Azure AI/HPC. Multipath RDMA for large-scale training, KV cache transfer for distributed inference, and GPU cluster validation."
+header:
+  image: yangwang-2026.jpg
+author_profile: false
+redirect_from:
   - /about/
   - /about.html
 ---
 
-<div class="home-intro">
-  <p class="home-intro__eyebrow">Yang Wang · Software Engineer II, <a href="https://azure.microsoft.com/en-us/solutions/high-performance-computing">Azure HPC</a>, <a href="https://www.microsoft.com/">Microsoft</a></p>
-  <p class="home-intro__lead">I build high-performance, production-grade infrastructure for large-scale AI and HPC systems.</p>
-
-  <p>My work spans <a href="https://arxiv.org/abs/2605.04333">resilient data center networking</a> (MRC and SRv6), topology-aware <a href="https://github.com/microsoft/superbenchmark">interconnect benchmarking</a> across NVLink, InfiniBand, and Ethernet, GPU and fabric <a href="https://github.com/Azure/Moneo">observability</a>, and agentic tooling that connects LLM agents to real infrastructure workflows. I like building systems that make cloud-scale infrastructure measurable, diagnosable, and resilient in production.</p>
-
-  <p>Before joining Microsoft, I received my M.S. in Electrical Engineering from <a href="https://www.nagoya-u.ac.jp/">Nagoya University</a> and my B.S. in Electronic and Information Engineering from <a href="https://www.xaut.edu.cn/">Xi'an University of Technology</a>.</p>
-
-  <div class="home-actions">
-    <a class="home-button" href="/experience/">Experience</a>
-    <a class="home-button home-button--secondary" href="/publications/">Publications</a>
-  </div>
-</div>
-
-## About
-
-I am a systems engineer who likes working close to the real constraints of infrastructure: throughput, latency, scheduling, failure recovery, and operational clarity. I care about systems that are fast not just on paper, but measurable, diagnosable, and resilient in production.
-
-At Microsoft Azure HPC, I work at the intersection of data center networking, high-performance computing, and LLM-driven automation. Recent work includes resilient transport for large training clusters (MRC and SRv6), the open-source [SuperBench](https://github.com/microsoft/superbenchmark) and [Moneo](https://github.com/Azure/Moneo) projects for benchmarking and observability, and an agentic platform that pairs LLM agents with infrastructure evaluation — all aimed at making failures easier to detect, isolate, and recover from at cluster scale.
-
-## Experience Highlights
-
-<div class="home-highlight-grid">
-  <article class="home-highlight">
-    <span>Current</span>
-    <h3><a href="https://azure.microsoft.com/en-us/solutions/high-performance-computing">Azure HPC</a> · <a href="https://www.microsoft.com/en-ca/about/contact-vancouver.aspx">Microsoft Canada</a></h3>
-    <p>Working on networking benchmarks, deployment readiness, and infrastructure automation for AI/HPC clusters in Vancouver.</p>
-  </article>
-
-  <article class="home-highlight">
-    <span>Networking</span>
-    <h3><a href="https://arxiv.org/abs/2605.04333">MRC and SRv6</a></h3>
-    <p>Contributing to resilient AI supercomputer networking for large training clusters and production-grade failure tolerance.</p>
-  </article>
-
-  <article class="home-highlight">
-    <span>Benchmark</span>
-    <h3><a href="https://github.com/microsoft/superbenchmark">SuperBench</a> and <a href="https://github.com/Azure/Moneo">Moneo</a></h3>
-    <p>Open-source, topology-aware benchmarking and GPU/InfiniBand observability for cloud AI infrastructure (USENIX ATC 2024 Best Paper).</p>
-  </article>
-
-  <article class="home-highlight">
-    <span>Agents</span>
-    <h3>Agentic Infrastructure</h3>
-    <p>An agentic platform pairing LLM agents with benchmark selection, infrastructure evaluation, and operational automation.</p>
-  </article>
-</div>
-
-<p class="section-link"><a href="/experience/">Read more about my experience →</a></p>
-
-## News
-
-- June 2026: Our cross-company paper <a class="home-link" href="https://arxiv.org/abs/2606.18170">The Multipath Reliable Connection (MRC) Transport</a> appeared on arXiv, presenting an open, production-grade transport for large-scale AI/ML training over best-effort Ethernet.
-- May 2026: Our cross-company paper <a class="home-link" href="https://arxiv.org/abs/2605.04333">Resilient AI Supercomputer Networking using MRC and SRv6</a> appeared on arXiv, with collaboration across OpenAI, Microsoft, AMD, Broadcom, and NVIDIA.
-- Apr. 2026: <a class="home-link" href="https://dl.acm.org/doi/10.1145/3767334">SuperBench</a> was extended in ACM Transactions on Computer Systems.
-- Nov. 2024: Transferred from Microsoft China in Beijing to Microsoft Canada Development Centre in Vancouver.
-- July 2024: <a class="home-link" href="https://www.usenix.org/conference/atc24/presentation/xiong">SuperBench</a> was published at USENIX ATC 2024 and received a Best Paper Award.
-- Oct. 2021: Joined Microsoft.
-- Sept. 2021: Completed my master's degree at Nagoya University.
-
-## Research Interests
-
-- High-performance networking and resilient transport for large-scale AI and HPC clusters
-- Interconnect benchmarking, validation, and observability for AI infrastructure
-- LLM-driven agents and automation for infrastructure evaluation and operations
-
-## Selected Publications
-
-<div class="pub-list pub-list--compact">
-  <article class="pub-item pub-item--featured">
-    <h3 class="pub-title"><a href="https://arxiv.org/abs/2606.18170">The Multipath Reliable Connection (MRC) Transport</a></h3>
-    <p class="pub-authors">Rip Sohan, Eric Spada, Eric Davis, Mark Handley, Idan Burstein, Tony Hurson, Jithin Jose, Vivek Kashyap, Rong Pan, Sayantan Sur, Sreevatsa Anantharamu, Aviv Barnea, Adrian Caulfield, Elazar Cohen, Elliot Edmunds, Yamin Friedman, Mahdieh Ghazi, Murali Guramali, Torsten Hoefler, Vipin Jain, Abdul Kabbani, Noam Katz, Yanfang Le, Charlie Mbariky, Guglielmo Morandin, Masoud Moshref, Shane O'Neil, Michael Papamichael, Jonas Pfefferle, Siva Santosh Pyla, Costin Raiciu, David Riddoch, Karen Schramm, Yuval Shpigelman, Shahaf Shuler, Shy Shyman, Raghava Sivaramu, Amin Tootoonchian, <strong>Yang Wang</strong></p>
-    <div class="pub-meta"><span class="pub-badge pub-badge--blue">MRC</span><span>arXiv 2026</span></div>
-  </article>
-
-  <article class="pub-item pub-item--featured">
-    <h3 class="pub-title"><a href="https://arxiv.org/abs/2605.04333">Resilient AI Supercomputer Networking using MRC and SRv6</a></h3>
-    <p class="pub-note">Authors are grouped by company; within each company, names are listed alphabetically.</p>
-    <div class="pub-author-groups pub-author-groups--compact">
-      <p><strong>OpenAI:</strong> Joao Araujo, Alex Chow, Mark Handley, Ryder Lewis, Christoph Paasch, Jitendra Padhye, Michael Papamichael, Greg Steinbrecher, Amin Tootoonchian, Lihua Yuan</p>
-      <p><strong>Microsoft:</strong> S. Anantharamu, Abhishek Dosi, Mohit Garg, Mahdieh Ghazi, Torsten Hoefler, Deepal Jayasinghe, Jithin Jose, Abdul Kabbani, Guohan Lu, <strong>Yang Wang</strong></p>
-      <p><strong>AMD:</strong> K. Doddapaneni, Murali Garimella, Vipin Jain, Yanfang Le, H. Nagulapalli, S. Narayanan, Rong Pan, Rathina Sabesan, Raghava Sivaramu, Rip Sohan</p>
-      <p><strong>Broadcom:</strong> Eric Davis, Dragos Dumitrescu, Mohan Kalkunte, Bhaswar Mitra, Guglielmo Morandin, Adrian Popa, Costin Raiciu, Eric Spada, John Spillane, Niranjan Vaidya</p>
-      <p><strong>NVIDIA:</strong> Aviv Barnea, Idan Burstein, Elazar Cohen, Yamin Friedman, Noam Katz, Masoud Moshref, Yuval Shpigelman, Shahaf Shuler, Shy Shyman, Sayantan Sur</p>
+<div class="page" markdown="0">
+  <header>
+    <div class="portrait-frame">
+      <img class="portrait" width="512" height="512" src="{{ '/images/yangwang-2026.jpg' | relative_url }}" alt="Yang Wang">
+      <svg class="seal" aria-hidden="true" viewBox="0 0 48 48">
+        <rect width="48" height="48" fill="currentColor" rx="3"/>
+        <g stroke="#fff8e9" stroke-width="2.5" stroke-linecap="square" fill="none">
+          <path d="M10 8 24 20 38 8M24 20v9"/>
+          <path d="M9 17 14 39 24 29 34 39 39 17"/>
+        </g>
+      </svg>
     </div>
-    <div class="pub-meta"><span class="pub-badge pub-badge--blue">MRC</span><span>arXiv 2026</span></div>
-  </article>
-
-  <article class="pub-item">
-    <h3 class="pub-title"><a href="https://www.usenix.org/conference/atc24/presentation/xiong">SuperBench: Improving Cloud AI Infrastructure Reliability with Proactive Validation</a> <span class="pub-award">⭐ Best Paper Award</span></h3>
-    <p class="pub-authors">Yifan Xiong, Yuting Jiang, Ziyue Yang, Lei Qu, Guoshuai Zhao, Shuguang Liu, Dong Zhong, Boris Pinzur, Jie Zhang, <strong>Yang Wang</strong>, Jithin Jose, Hossein Pourreza, Jeff Baxter, Kushal Datta, Prabhat Ram, Luke Melton, Joe Chau, Peng Cheng, Yongqiang Xiong, Lidong Zhou</p>
-    <div class="pub-meta"><span class="pub-badge pub-badge--blue">ATC</span><span>USENIX ATC 2024 / TOCS 2026</span></div>
-  </article>
-
-  <article class="pub-item">
-    <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/document/9273621">Resource Assignment Based on Core-State Value Evaluation to Handle Crosstalk and Spectrum Fragments in SDM Elastic Optical Networks</a> <span class="pub-award">⭐ Best Student Paper Award</span></h3>
-    <p class="pub-authors"><strong>Yang Wang</strong>, Yojiro Mori, Hiroshi Hasegawa</p>
-    <div class="pub-meta"><span class="pub-badge pub-badge--orange">OECC</span><span>Opto-Electronics and Communications Conference, 2020</span></div>
-  </article>
+    <div>
+      <h1>Yang Wang</h1>
+      <p class="role">Software Engineer II</p>
+      <a href="https://azure.microsoft.com/en-us/solutions/high-performance-computing">Microsoft Azure AI/HPC</a>
+      <p class="city">Vancouver, Canada</p>
+    </div>
+    <nav aria-label="Contact and profiles">
+      <a class="contact" href="mailto:ryoyukiyang@outlook.com">ryoyukiyang@outlook.com</a>
+      <a class="cv" href="{{ '/files/Yang-Wang-Inference-RDMA.pdf' | relative_url }}" download="Yang-Wang-Inference-RDMA.pdf">CV (PDF)</a>
+      <a href="https://github.com/RyoYang">GitHub</a>
+      <a href="https://www.linkedin.com/in/yang-wang-9668aa186">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?hl=en&amp;user=yti-3McAAAAJ">Google Scholar</a>
+    </nav>
+    <button class="theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.1A9 9 0 0 1 11 3.2a9 9 0 1 0 9.8 9.9Z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+    </button>
+  </header>
+  <main>
+    <section class="bio" aria-label="Research and engineering">
+      <p class="lead">I work on <em>multipath RDMA</em> for AI training and KV cache transfer for <em>distributed inference</em>.</p>
+      <p id="mrc">I’m a core member of Microsoft’s team behind <a href="https://www.opencompute.org/documents/ocp-mrc-1-0-pdf">Multipath Reliable Connection</a> (MRC), a joint effort with OpenAI, NVIDIA, AMD, Broadcom and Intel. I drove software bring-up on multi-plane GB200 clusters and co-authored the papers on MRC’s design<a class="cite" href="#transport" aria-label="Paper 1, MRC transport">[1]</a> and deployment<a class="cite" href="#deployment" aria-label="Paper 2, MRC and SRv6">[2]</a>.</p>
+      <p>Rocket uses the <a href="https://github.com/RyoYang/Mooncake/tree/yangwang1/support-mrc-transport/mooncake-transfer-engine/src/transport/mrc_transport">MRC backend I built for Mooncake</a> to transfer KV caches between GPUs during MAI model post-training. In prefill/decode disaggregation (PDD), I’m interested in when it’s faster to wait for a worker with a cached prefix than to move those KV blocks to an idle GPU.</p>
+      <p id="validation">After building all-pairs NIC tests for SuperBench<a class="cite" href="#superbench" aria-label="Paper 3, SuperBench">[3]</a>, I worked with OpenAI on topology-aware NCCL and MPI benchmarks to isolate faulty links and switches. I’ve run NCCL workloads on 60,000 GB200 GPUs and validated over 100,000 GB200 and GB300 GPUs across clusters.</p>
+    </section>
+    <section id="publications" aria-labelledby="papers">
+      <div class="section-title">
+        <h2 id="papers">Selected papers</h2>
+        <a href="{{ '/publications/' | relative_url }}">All publications &rarr;</a>
+      </div>
+      <article id="transport" class="paper">
+        <div class="reference">
+          <div class="links"><a class="index" href="#mrc" aria-label="Back to the MRC transport citation">[1]</a><span>IEEE HotI 2026</span><a href="https://www.opencompute.org/documents/ocp-mrc-1-0-pdf">OCP specification</a></div>
+          <h3><a href="https://arxiv.org/abs/2606.18170">The Multipath Reliable Connection (MRC) Transport</a></h3>
+          <p>A single queue pair can send packets over many paths. A negotiated sequence window bounds how much state each NIC needs to track packets that arrive out of order.</p>
+          <details>
+          <summary>39 authors from Microsoft, OpenAI, NVIDIA, AMD, Broadcom and Intel</summary>
+          <p>Rip Sohan, Eric Spada, Eric Davis, Mark Handley, Idan Burstein, Tony Hurson, Jithin Jose, Vivek Kashyap, Rong Pan, Sayantan Sur, Sreevatsa Anantharamu, Aviv Barnea, Adrian Caulfield, Elazar Cohen, Elliot Edmunds, Yamin Friedman, Mahdieh Ghazi, Murali Garimella, Torsten Hoefler, Vipin Jain, Abdul Kabbani, Noam Katz, Yanfang Le, Charlie Mbariky, Guglielmo Morandin, Masoud Moshref, Shane O’Neil, Michael Papamichael, Jonas Pfefferle, Siva Santosh Pyla, Costin Raiciu, David Riddoch, Karen Schramm, Yuval Shpigelman, Shahaf Shuler, Shy Shyman, Raghava Sivaramu, Amin Tootoonchian, <strong>Yang Wang</strong></p>
+        </details>
+        </div>
+        <div class="figure" aria-hidden="true">
+          <svg viewBox="0 0 150 114" stroke-linejoin="round">
+            <g class="fine">
+              <path d="M9 57C43 -6 107 -6 141 57 M9 57C43 4 107 4 141 57 M9 57C43 14 107 14 141 57 M9 57C43 24 107 24 141 57 M9 57C43 34 107 34 141 57 M9 57C43 44 107 44 141 57 M9 57C43 54 107 54 141 57 M9 57C43 64 107 64 141 57 M9 57C43 74 107 74 141 57 M9 57C43 84 107 84 141 57 M9 57C43 94 107 94 141 57 M9 57C43 104 107 104 141 57 M9 57C43 114 107 114 141 57"/>
+            </g>
+            <path class="route" d="M9 57C43 24 107 24 141 57 M9 57C43 94 107 94 141 57"/>
+            <g class="nodes"><circle cx="9" cy="57" r="5"/><circle cx="141" cy="57" r="5"/></g>
+            <g class="point"><circle cx="48" cy="35.4" r="4.1"/><circle cx="100" cy="81.5" r="4.1"/></g>
+          </svg>
+        </div>
+      </article>
+      <article id="deployment" class="paper">
+        <div class="reference">
+          <div class="links"><a class="index" href="#mrc" aria-label="Back to the deployment citation">[2]</a><span>arXiv 2026</span><a href="https://arxiv.org/pdf/2605.04333#page=8">Figure 8</a><a href="https://openai.com/index/mrc-supercomputer-networking/">OpenAI write-up</a></div>
+          <h3><a href="https://arxiv.org/abs/2605.04333">Resilient AI Supercomputer Networking using MRC and SRv6</a></h3>
+          <p>During a 75,000-GPU pretraining run, throughput dipped when a switch stopped forwarding packets. By the time the switch rebooted, MRC had already routed around it. There was no second dip.</p>
+          <details>
+          <summary>50 authors from OpenAI, Microsoft, AMD, Broadcom and NVIDIA</summary>
+          <p><b>OpenAI:</b> Joao Araujo, Alex Chow, Mark Handley, Ryder Lewis, Christoph Paasch, Jitendra Padhye, Michael Papamichael, Greg Steinbrecher, Amin Tootoonchian, Lihua Yuan</p>
+          <p><b>Microsoft:</b> S. Anantharamu, Abhishek Dosi, Mohit Garg, Mahdieh Ghazi, Torsten Hoefler, Deepal Jayasinghe, Jithin Jose, Abdul Kabbani, Guohan Lu, <strong>Yang Wang</strong></p>
+          <p><b>AMD:</b> K. Doddapaneni, Murali Garimella, Vipin Jain, Yanfang Le, H. Nagulapalli, S. Narayanan, Rong Pan, Rathina Sabesan, Raghava Sivaramu, Rip Sohan</p>
+          <p><b>Broadcom:</b> Eric Davis, Dragos Dumitrescu, Mohan Kalkunte, Bhaswar Mitra, Guglielmo Morandin, Adrian Popa, Costin Raiciu, Eric Spada, John Spillane, Niranjan Vaidya</p>
+          <p><b>NVIDIA:</b> Aviv Barnea, Idan Burstein, Elazar Cohen, Yamin Friedman, Noam Katz, Masoud Moshref, Yuval Shpigelman, Shahaf Shuler, Shy Shyman, Sayantan Sur</p>
+        </details>
+        </div>
+        <div class="figure" aria-hidden="true">
+          <svg viewBox="0 0 150 114" stroke-linejoin="round">
+            <path class="fine" d="M12 88 37 19 54 88 75 19 96 88 113 19 138 88 M12 88 75 19 138 88 37 19 96 88 M12 88 113 19 54 88 M54 88 75 19 M96 88 75 19"/>
+            <path class="route" d="M12 88 37 19 138 88"/>
+            <g class="nodes">
+              <rect x="28" y="14" width="18" height="10" rx="1"/><rect x="104" y="14" width="18" height="10" rx="1"/>
+              <rect x="3" y="83" width="18" height="10" rx="1"/><rect x="45" y="83" width="18" height="10" rx="1"/><rect x="87" y="83" width="18" height="10" rx="1"/><rect x="129" y="83" width="18" height="10" rx="1"/>
+              <path d="M12 94v10M54 94v10M96 94v10M138 94v10"/>
+            </g>
+            <g class="point"><circle cx="12" cy="104" r="4"/><circle cx="138" cy="104" r="4"/></g>
+            <path class="route" d="m70 14 10 10m-10 0 10-10"/>
+          </svg>
+        </div>
+      </article>
+      <article id="superbench" class="paper">
+        <div class="reference">
+          <div class="links"><a class="index" href="#validation" aria-label="Back to the SuperBench citation">[3]</a><span>USENIX ATC 2024</span><span class="prize">Best Paper Award</span><a href="https://github.com/microsoft/superbenchmark">Code</a><a href="https://dl.acm.org/doi/10.1145/3767334">ACM TOCS 2026</a></div>
+          <h3><a href="https://www.usenix.org/conference/atc24/presentation/xiong">SuperBench: Improving Cloud AI Infrastructure Reliability with Proactive Validation</a></h3>
+          <p>Redundant links can keep a machine online while a training job slows down. SuperBench uses targeted benchmarks to catch this degradation before deployment.</p>
+          <details>
+          <summary>20 authors from Microsoft and Microsoft Research</summary>
+          <p>Yifan Xiong, Yuting Jiang, Ziyue Yang, Lei Qu, Guoshuai Zhao, Shuguang Liu, Dong Zhong, Boris Pinzur, Jie Zhang, <strong>Yang Wang</strong>, Jithin Jose, Hossein Pourreza, Jeff Baxter, Kushal Datta, Prabhat Ram, Luke Melton, Joe Chau, Peng Cheng, Yongqiang Xiong, Lidong Zhou</p>
+        </details>
+        </div>
+        <div class="figure" aria-hidden="true">
+          <svg viewBox="0 0 150 114" stroke-linejoin="round">
+            <g class="fine">
+              <path d="M75 7 104 17 123 42 123 72 104 97 75 107 46 97 27 72 27 42 46 17Z"/>
+              <path id="chords" d="M75 7 123 42M75 7 123 72M75 7 104 97M75 7 75 107"/>
+              <use href="#chords" transform="rotate(36 75 57)"/><use href="#chords" transform="rotate(72 75 57)"/>
+              <use href="#chords" transform="rotate(108 75 57)"/><use href="#chords" transform="rotate(144 75 57)"/>
+              <use href="#chords" transform="rotate(180 75 57)"/><use href="#chords" transform="rotate(216 75 57)"/>
+              <use href="#chords" transform="rotate(252 75 57)"/><use href="#chords" transform="rotate(288 75 57)"/><use href="#chords" transform="rotate(324 75 57)"/>
+            </g>
+            <path class="route" d="M75 7 123 72M46 17 104 97M27 42 75 107M104 17 123 42M27 72 46 97"/>
+            <g class="point">
+              <circle cx="75" cy="7" r="4.1"/><circle cx="104" cy="17" r="4.1"/><circle cx="123" cy="42" r="4.1"/><circle cx="123" cy="72" r="4.1"/><circle cx="104" cy="97" r="4.1"/>
+              <circle cx="75" cy="107" r="4.1"/><circle cx="46" cy="97" r="4.1"/><circle cx="27" cy="72" r="4.1"/><circle cx="27" cy="42" r="4.1"/><circle cx="46" cy="17" r="4.1"/>
+            </g>
+          </svg>
+        </div>
+      </article>
+    </section>
+    <section class="background" id="experience">
+      <div class="section-title"><h2>Background</h2><a href="{{ '/experience/' | relative_url }}">Experience &rarr;</a></div>
+      <p>I joined Microsoft in Beijing in 2021 and moved to Vancouver in 2024. In Beijing I worked on switch qualification and built GPU and InfiniBand telemetry for <a href="https://github.com/Azure/Moneo">Moneo</a>.</p>
+      <p>Before Microsoft, I studied <a href="https://opg.optica.org/abstract.cfm?uri=PSC-2021-W1B.3">routing and spectrum allocation in optical networks</a> at Nagoya University (M.Eng., 2021). I received my B.Sc. from Xi’an University of Technology in 2019.</p>
+    </section>
+    <footer><a href="mailto:ryoyukiyang@outlook.com">ryoyukiyang@outlook.com</a><a href="#top">Back to top &uarr;</a></footer>
+  </main>
 </div>
-
-<p class="pub-more"><a href="/publications/">See my full list of publications →</a></p>
