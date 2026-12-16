@@ -59,7 +59,6 @@ header {
   line-height: 1.55;
 }
 .portrait-frame {
-  position: relative;
   width: 82%;
   max-width: 182px;
   margin-bottom: 29px;
@@ -71,20 +70,6 @@ header {
   display: block;
   object-fit: cover;
   object-position: 50% 42%;
-  filter: grayscale(1) sepia(.09) contrast(1.04);
-}
-.portrait-frame:hover .portrait { filter: none; }
-@media(prefers-reduced-motion: no-preference) {
-  .portrait { transition: filter .36s; }
-}
-.seal {
-  width: 26%;
-  position: absolute;
-  right: -8%;
-  bottom: -5%;
-  transform: rotate(-5deg);
-  color: #bd402a;
-  box-shadow: 0 1px 0 #0001;
 }
 .role { font-weight: 550; color: var(--ink); }
 .city, .theme { color: var(--quiet); }

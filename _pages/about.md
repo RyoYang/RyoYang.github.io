@@ -15,13 +15,6 @@ redirect_from:
   <header>
     <div class="portrait-frame">
       <img class="portrait" width="512" height="512" src="{{ '/images/yangwang-2026.jpg' | relative_url }}" alt="Yang Wang">
-      <svg class="seal" aria-hidden="true" viewBox="0 0 48 48">
-        <rect width="48" height="48" fill="currentColor" rx="3"/>
-        <g stroke="#fff8e9" stroke-width="2.5" stroke-linecap="square" fill="none">
-          <path d="M10 8 24 20 38 8M24 20v9"/>
-          <path d="M9 17 14 39 24 29 34 39 39 17"/>
-        </g>
-      </svg>
     </div>
     <div>
       <h1>Yang Wang</h1>
