@@ -227,7 +227,16 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 15
   letter-spacing: -.017em;
 }
 .entry-head span { font-variant-numeric: tabular-nums; }
-.entry > p, .entry details p, .skills { font-size: 15px; margin-top: 10px; }
+.entry > p, .entry details p { font-size: 15px; margin-top: 10px; }
+.skills {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 14px 24px;
+  margin: 20px 0 0;
+  font-size: 15px;
+}
+.skills dt { color: var(--ink); font-weight: 560; }
+.skills dd { margin: 0; text-wrap: pretty; }
 .entry p a { color: var(--accent); }
 .entry details { margin-top: 12px; }
 .entry details a:hover, .entry p a:hover { text-decoration: underline; }
@@ -263,6 +272,8 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 15
   .bio .lead + p { margin-top: 18px; }
 }
 @media(max-width: 600px) {
+  .skills { grid-template-columns: 1fr; row-gap: 3px; }
+  .skills dd + dt { margin-top: 12px; }
   header { font-size: 14px; grid-template-columns: 95px 1fr; gap: 19px 22px; }
   .name { font-size: clamp(29px, 8.1vw, 35px); }
   .contact { flex-basis: 100%; }

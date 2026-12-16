@@ -58,10 +58,21 @@ author_profile: false
       <div><h3><a href="https://www.xaut.edu.cn/">Xi'an University of Technology</a></h3><p>Xi'an, China</p></div>
       <span>Sept. 2015 – July 2019</span>
     </div>
-    <p>B.Sc. in Electrical Information and Engineering · Major GPA 3.43/4.0</p>
-    <p>Thesis: An Encoding-Free Genetic Algorithm for Topology Optimization</p>
-    <p>Supervisor: <a href="https://www.researchgate.net/profile/Qing-Liu-122">Dr. Qing Liu</a></p>
+    <p>B.Sc. in Electrical Information and Engineering</p>
   </article>
   <div class="section-title"><h2 id="skills">Skills</h2></div>
-  <p class="skills">Python · C/C++ · Rust · Golang · Shell · Torch · Slurm · InfiniBand · MPI · NCCL · Megatron-LM · LLM Agents</p>
+  <dl class="skills">
+    <dt>RDMA networking</dt>
+    <dd>Multipath transport (MRC), GPUDirect RDMA, RoCEv2, InfiniBand and libibverbs</dd>
+    <dt>Distributed inference</dt>
+    <dd>Prefill/decode disaggregation, KV cache transfer and LLM serving with SGLang</dd>
+    <dt>Benchmarking</dt>
+    <dd>Topology-aware benchmarks for GPU communication with NCCL and MPI</dd>
+    <dt>Observability</dt>
+    <dd>GPU and network telemetry, fault localization, Prometheus, Grafana and Kusto</dd>
+    <dt>ML infrastructure</dt>
+    <dd>PyTorch, Megatron-LM, Linux, Slurm and Kubernetes</dd>
+    <dt>Programming</dt>
+    <dd>C/C++, Python, Go, Rust and Shell</dd>
+  </dl>
 </div>
